@@ -1,6 +1,6 @@
 # Calculadora de Funções — Pitágoras, Bhaskara, Distância e Juros
 
-Projeto escrito em **linguagem C** (exercício da disciplina AP2-PC).
+Projeto escrito em **linguagem C**.
 
 ## O que o programa faz
 Calculadora em menu com quatro operações: teorema de Pitágoras (com sub-menu para
